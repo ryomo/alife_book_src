@@ -1,5 +1,45 @@
 # 作って動かす ALife - 実装を通した人工生命モデル入門
 
+## 更新概要
+
+このリポジトリは、 [alifelab/alife\_book\_src: 「作って動かすALife - 実装を通した人工生命モデル理論入門」サンプルコード](https://github.com/alifelab/alife_book_src) をフォークし、2026年2月現在の環境で動作するように更新したものです。
+
+### 前提
+
+- Python
+- uv
+
+### セットアップ
+
+```sh
+cd alife_book_src/
+uv sync --frozen
+```
+
+（オプション）OpenGLを使えるようにする:
+
+```sh
+sudo apt install mesa-utils
+glxgears
+```
+
+### 実行方法
+
+各章のフォルダへ移動してから実行してください。
+
+Chapger 2の実行例:
+
+```sh
+cd chap02/
+uv run game_of_life.py
+```
+
+---
+
+以下、元のREADME.mdの内容です。
+
+---
+
 本リポジトリはオライリー・ジャパン発行書籍『[作って動かす ALife](https://www.oreilly.co.jp/books/9784873118475/)』のサポートサイトです。
 
 * 書籍内に誤植などを見つけた方はこちら &rarr; [正誤表](https://github.com/alifelab/alife_book_src/wiki/%E6%AD%A3%E8%AA%A4%E8%A1%A8)
